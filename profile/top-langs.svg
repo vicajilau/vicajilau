@@ -188,7 +188,7 @@
           data-testid="lang-progress"
           x="244.11"
           y="0"
-          width="15.879999999999999"
+          width="15.89"
           height="8"
           fill="#A97BFF"
         />
@@ -206,7 +206,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#555555" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C 22.88%
+        C 22.87%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -234,7 +234,7 @@
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin 2.35%
+        Kotlin 2.36%
       </text>
     </g>
   </g></g>
