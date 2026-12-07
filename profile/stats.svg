@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Victor Carreras&#39; GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 2053, Total Commits  (last year) : 2998, Total PRs: 625, Total Issues: 164, Contributed to (last year): 31</desc>
+        <desc id="descId">Total Stars Earned: 2052, Total Commits  (last year) : 2979, Total PRs: 625, Total Issues: 165, Contributed to (last year): 31</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 4.463000596484193;
+        stroke-dashoffset: 4.4584345350753;
       }
     }
   
@@ -198,7 +198,7 @@
         x="204.01"
         y="12.5"
         data-testid="issues"
-      >164</text>
+      >165</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
